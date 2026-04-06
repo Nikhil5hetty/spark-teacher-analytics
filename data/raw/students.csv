@@ -1,0 +1,7 @@
+student_id,student_name,school_id,class_id,enrollment_date,status
+stu-001,Ada Kim,school-1,class-10,2026-03-01,active
+stu-002,Luis Chen,school-1,class-10,2026-03-02,active
+stu-003,Nora Ali,school-1,class-11,2026-03-03,active
+stu-004,Mia Patel,school-2,class-20,2026-03-04,active
+stu-005,Sam Reed,school-2,class-20,2026-03-04,active
+

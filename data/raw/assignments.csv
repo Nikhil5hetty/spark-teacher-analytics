@@ -1,0 +1,7 @@
+assignment_id,class_id,teacher_id,assignment_name,max_score,assigned_date,due_date
+asg-101,class-10,t-01,Algebra Quiz,100,2026-04-01,2026-04-05
+asg-102,class-10,t-01,Geometry Quiz,100,2026-04-03,2026-04-07
+asg-201,class-11,t-02,Physics Quiz,100,2026-04-02,2026-04-06
+asg-202,class-20,t-03,History Quiz,100,2026-04-03,2026-04-07
+asg-203,class-20,t-03,Civics Quiz,100,2026-04-04,2026-04-08
+

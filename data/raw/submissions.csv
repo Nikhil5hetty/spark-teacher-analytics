@@ -1,0 +1,10 @@
+submission_id,assignment_id,student_id,submitted_at,score,attempt_number,status
+sub-001,asg-101,stu-001,2026-04-04T12:00:00Z,92,1,graded
+sub-002,asg-101,stu-002,2026-04-04T12:30:00Z,84,1,graded
+sub-003,asg-102,stu-001,2026-04-06T11:00:00Z,90,1,graded
+sub-004,asg-201,stu-003,2026-04-05T09:00:00Z,95,1,graded
+sub-005,asg-201,stu-004,2026-04-05T09:05:00Z,70,1,graded
+sub-006,asg-202,stu-004,2026-04-06T15:05:00Z,81,1,graded
+sub-007,asg-203,stu-005,2026-04-07T10:00:00Z,78,1,graded
+sub-008,asg-203,stu-004,2026-04-07T11:00:00Z,88,1,graded
+
